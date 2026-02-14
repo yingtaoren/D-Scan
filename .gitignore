@@ -1,5 +1,6 @@
 # Dataset files
 backup/
+upload.py
 
 # Saved weights and model files
 saved_*/
