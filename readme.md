@@ -23,7 +23,7 @@ MODEL_ID = "/your/path/to/Llama-3.1-8B-Instruct"
 ## 2. Quick Start
 
 The full workflow consists of three steps: **Collect Internal States → Compute Features → Train Classifier**.
-
+The question and related retrieved documents are provided in https://huggingface.co/datasets/An998/D-SCAN.
 ### Step 1: Collect Model Internal States
 
 ```bash
