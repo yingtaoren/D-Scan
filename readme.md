@@ -1,4 +1,4 @@
-# WhenContextBites:DetectingRAGPoisoningvia Document-LevelAttentionCollapse
+# When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse
 
 D-SCAN is an analysis framework for detecting document poisoning attacks in RAG (Retrieval-Augmented Generation) systems. It collects LLM internal states during generation (token probabilities and attention weights), extracts multi-dimensional features, and trains classifiers to distinguish between clean and poisoned retrieved documents.
 
