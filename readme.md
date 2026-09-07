@@ -258,3 +258,31 @@ Per-category classifier performance is also printed during `compute_feature.py` 
 | `answer_probability`           | `aprob_*`                                |
 | `probability_dynamics`         | `pdyn_*`                                 |
 | `cross_sample_prob_consistency`| `cspc_*`                                 |
+
+
+---
+## Citation
+
+If you find our work useful, please consider citing our paper:
+
+Paper: [When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse
+](https://dl.acm.org/doi/abs/10.1145/3805712.3809904)
+
+```bibtex
+@inproceedings{dscan,
+author = {Ren, Yingtao and Zhao, Ziyi and Fu, Yiwei and Luo, Xiao and Chang, Yu-Cheng and Lin, Chin-Teng},
+title = {When Context Bites: Detecting RAG Poisoning via Document-Level Attention Collapse},
+year = {2026},
+isbn = {9798400725999},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3805712.3809904},
+doi = {10.1145/3805712.3809904},
+booktitle = {Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+pages = {4080–4086},
+numpages = {7},
+keywords = {retrieval-augmented generation, information security, question answering system},
+location = {Australia},
+series = {SIGIR '26}
+}
+```
